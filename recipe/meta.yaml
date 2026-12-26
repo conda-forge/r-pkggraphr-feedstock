@@ -3,7 +3,7 @@
 
 package:
   name: r-pkggraphr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 29c2790f256538d70db545af3a5f3f5357d60266186c87b4a8c4e918cf46bc1d
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
